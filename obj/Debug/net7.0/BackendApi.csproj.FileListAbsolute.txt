@@ -1,0 +1,70 @@
+D:\SistemaEmprendimientos\BackendApi\bin\Debug\net7.0\appsettings.Development.json
+D:\SistemaEmprendimientos\BackendApi\bin\Debug\net7.0\appsettings.json
+D:\SistemaEmprendimientos\BackendApi\bin\Debug\net7.0\BackendApi.exe
+D:\SistemaEmprendimientos\BackendApi\bin\Debug\net7.0\BackendApi.deps.json
+D:\SistemaEmprendimientos\BackendApi\bin\Debug\net7.0\BackendApi.runtimeconfig.json
+D:\SistemaEmprendimientos\BackendApi\bin\Debug\net7.0\BackendApi.dll
+D:\SistemaEmprendimientos\BackendApi\bin\Debug\net7.0\BackendApi.pdb
+D:\SistemaEmprendimientos\BackendApi\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+D:\SistemaEmprendimientos\BackendApi\bin\Debug\net7.0\Microsoft.OpenApi.dll
+D:\SistemaEmprendimientos\BackendApi\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\SistemaEmprendimientos\BackendApi\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\SistemaEmprendimientos\BackendApi\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\BackendApi.csproj.AssemblyReference.cache
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\BackendApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\BackendApi.AssemblyInfoInputs.cache
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\BackendApi.AssemblyInfo.cs
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\BackendApi.csproj.CoreCompileInputs.cache
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\BackendApi.MvcApplicationPartsAssemblyInfo.cs
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\BackendApi.MvcApplicationPartsAssemblyInfo.cache
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\staticwebassets\msbuild.BackendApi.Microsoft.AspNetCore.StaticWebAssets.props
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\staticwebassets\msbuild.build.BackendApi.props
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.BackendApi.props
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.BackendApi.props
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\staticwebassets.pack.json
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\staticwebassets.build.json
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\staticwebassets.development.json
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\scopedcss\bundle\BackendApi.styles.css
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\BackendApi.csproj.CopyComplete
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\BackendApi.dll
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\refint\BackendApi.dll
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\BackendApi.pdb
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\BackendApi.genruntimeconfig.cache
+D:\SistemaEmprendimientos\BackendApi\obj\Debug\net7.0\ref\BackendApi.dll
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\appsettings.json
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\BackendApi.staticwebassets.endpoints.json
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\BackendApi.exe
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\BackendApi.deps.json
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\BackendApi.runtimeconfig.json
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\BackendApi.dll
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\BackendApi.pdb
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\BackendApi.csproj.AssemblyReference.cache
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\BackendApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\BackendApi.AssemblyInfoInputs.cache
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\BackendApi.AssemblyInfo.cs
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\BackendApi.csproj.CoreCompileInputs.cache
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\BackendApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\BackendApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\scopedcss\bundle\BackendApi.styles.css
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\swae.build.ex.cache
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\BackendApi.csproj.Up2Date
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\BackendApi.dll
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\refint\BackendApi.dll
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\BackendApi.pdb
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\BackendApi.genruntimeconfig.cache
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\ref\BackendApi.dll
+C:\Users\SCPC405\Desktop\exa 2\ApiBackend-main\BackendApi\obj\Debug\net7.0\BackendApi.sourcelink.json
